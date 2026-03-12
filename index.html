@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissor</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2 class="title">Rock - Papper - Scissor</h2>
+        <div class="box">
+            <h3>Select your Hand</h3>
+            <div class="image">
+                <div class="rock"><img src="images/rock.png" alt="Rock"></div>
+                <div class="paper"><img src="images/paper.png" alt="Paper"></div>
+                <div class="scissor"><img src="./images/scissor.png" alt="Scissor"></div>
+            </div>
+        </div>
+
+        <div class="players">
+            <h3>Player <span>v/s</span> Computer</h3>
+            <div class="player">
+                <img src="./images/rock.png" alt="Rock">
+            </div>
+            <div class="computer">
+                <img src="./images/rock.png" alt="Rock">
+            </div>
+            <p class="msg"></p>
+        </div>
+
+        <div class="score">
+            <div class="won">
+                <h3>Won: <span>0</span></h3>
+            </div>
+            <div class="lost">
+                <h3>Lost: <span>0</span></h3>
+            </div>
+            <div class="draw">
+                <h3>Draw: <span>0</span></h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup">
+        <div class="popup-box">
+            <p class="popup-msg"></p>
+            <button class="close-btn">OK</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
